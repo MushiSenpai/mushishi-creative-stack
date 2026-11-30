@@ -14,7 +14,7 @@
 #
 # Cron: 1st of month 08:00. Manual: bash workflow-maintenance.sh
 set -u
-NTFY="https://ntfy.sh/mushishi-alerts-f7c7ab8ac7"
+NTFY="https://ntfy.sh/${NTFY_TOPIC:?set NTFY_TOPIC to your ntfy topic (treat it as a secret)}"
 SCRIPTS=/data/ai/01-workspace/scripts
 SITE=/data/ai/08-portfolio/theinvalid-site
 
